@@ -1,0 +1,6 @@
+{
+  "name": "ISA Group — Maquette Institutionnelle",
+  "description": "Maquette interactive du nouveau site d'ISA Group, groupe malagasy coordonné par ISA Holding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

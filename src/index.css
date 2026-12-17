@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --isa-canvas: #f8f9f7;
+    --isa-surface: #ffffff;
+    --isa-surface-alt: #eef2ef;
+    --isa-border: #dce3df;
+    --isa-ink: #111815;
+    --isa-muted: #4b5751;
+    --isa-green: #0f4c3a;
+    --isa-green-deep: #092e23;
+    --isa-green-soft: #eaf3ef;
+    --isa-amber: #d96b27;
+    --isa-amber-hover: #bd591b;
+    --isa-amber-soft: #fdf4ec;
+  }
+
+  html {
+    background-color: var(--isa-canvas);
+    color: var(--isa-ink);
+    font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--isa-canvas);
+    color: var(--isa-ink);
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: "Outfit", ui-sans-serif, system-ui, sans-serif;
+    letter-spacing: -0.015em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--isa-amber);
+    outline-offset: 3px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
